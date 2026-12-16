@@ -55,7 +55,6 @@ I’m open to interesting frontend, full-stack, and interactive web opportunitie
 
 - **Email:** [moawia.b56@gmail.com](mailto:moawia.b56@gmail.com)
 - **LinkedIn:** [Moawia Bsaiso](https://www.linkedin.com/in/moawia-bsaiso-1a8a58247)
-- **Portfolio:** Add your live portfolio URL here
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MoawiaBsaiso&label=Profile+views&style=flat-square&color=2563EB" alt="Profile views" />
